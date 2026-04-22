@@ -84,7 +84,7 @@ export default function Home() {
                         className="rounded-full shadow-lg"
                         priority />
                 </div>
-                <h1 className="text-3xl font-bold text-gray-800 mb-2">哄好了没？
+                <h1 className="text-3xl font-bold text-blue-600 mb-2">哄好了没？
                             </h1>
                 <p className="text-gray-500 text-sm">男朋友哄人大作战</p>
                 {user && <p className="text-blue-500 text-sm mt-2">欢迎回来，{user.username}！
@@ -145,7 +145,7 @@ export default function Home() {
                     </div>
                 </div>
                 <div
-                    className="bg-gradient-to-r from-blue-500 to-indigo-500 rounded-2xl shadow-lg p-6 mb-6 text-white">
+                    className="bg-gradient-to-r from-blue-500 to-rose-500 rounded-2xl shadow-lg p-6 mb-6 text-white">
                     <h2 className="text-xl font-bold mb-3 flex items-center gap-2">
                         <span className="text-2xl">💡</span>小贴士
                                   </h2>
@@ -201,7 +201,7 @@ export default function Home() {
                 </Link>
                 <Link href="/select">
                     <button
-                        className="w-full py-4 bg-gradient-to-r from-blue-500 to-indigo-500 text-white font-bold text-lg rounded-full shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-200">开始游戏 🎮
+                        className="w-full py-4 bg-gradient-to-r from-blue-500 to-rose-500 text-white font-bold text-lg rounded-full shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-200">开始游戏 🎮
                                   </button>
                 </Link>
                 <p className="text-center text-gray-400 text-xs mt-4">每天可以玩 50 次哦 ~
