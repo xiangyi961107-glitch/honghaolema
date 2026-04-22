@@ -37,39 +37,39 @@ export default function Home() {
     if (!mounted) {
         return (
             <div
-                className="min-h-screen bg-gradient-to-b from-pink-50 to-white flex items-center justify-center">
+                className="min-h-screen bg-gradient-to-b from-blue-50 to-white flex items-center justify-center">
                 <div className="animate-pulse">
-                    <div className="w-24 h-24 bg-pink-100 rounded-full mb-4 mx-auto" />
-                    <div className="h-8 bg-pink-100 rounded w-48 mx-auto" />
+                    <div className="w-24 h-24 bg-blue-100 rounded-full mb-4 mx-auto" />
+                    <div className="h-8 bg-blue-100 rounded w-48 mx-auto" />
                 </div>
             </div>
         );
     }
 
     return (
-        <div className="min-h-screen bg-gradient-to-b from-pink-50 to-white">
+        <div className="min-h-screen bg-gradient-to-b from-blue-50 to-white">
             {}
             <div className="max-w-md mx-auto px-4 pt-4">
                 {user ? <div
                     className="flex items-center justify-between bg-white rounded-full px-4 py-2 shadow-sm">
                     <div className="flex items-center gap-2">
                         <div
-                            className="w-8 h-8 bg-pink-100 rounded-full flex items-center justify-center">
+                            className="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center">
                             <span className="text-sm">👤</span>
                         </div>
                         <span className="text-gray-700 text-sm font-medium">{user.username}</span>
                     </div>
                     <button
                         onClick={handleLogout}
-                        className="text-gray-400 text-sm hover:text-pink-500">退出
+                        className="text-gray-400 text-sm hover:text-blue-500">退出
                                     </button>
                 </div> : <div className="flex items-center justify-end gap-2">
-                    <Link href="/login" className="text-gray-500 text-sm hover:text-pink-500">登录
+                    <Link href="/login" className="text-gray-500 text-sm hover:text-blue-500">登录
                                     </Link>
                     <span className="text-gray-300">|</span>
                     <Link
                         href="/register"
-                        className="text-pink-500 text-sm font-medium hover:text-pink-600">注册
+                        className="text-blue-500 text-sm font-medium hover:text-blue-600">注册
                                     </Link>
                 </div>}
             </div>
@@ -87,7 +87,7 @@ export default function Home() {
                 <h1 className="text-3xl font-bold text-gray-800 mb-2">哄好了没？
                             </h1>
                 <p className="text-gray-500 text-sm">男朋友哄人大作战</p>
-                {user && <p className="text-pink-500 text-sm mt-2">欢迎回来，{user.username}！
+                {user && <p className="text-blue-500 text-sm mt-2">欢迎回来，{user.username}！
                               </p>}
             </div>
             {}
@@ -99,17 +99,17 @@ export default function Home() {
                     <ul className="space-y-3">
                         <li className="flex items-start gap-3">
                             <span
-                                className="flex-shrink-0 w-6 h-6 bg-pink-100 text-pink-600 rounded-full flex items-center justify-center text-sm font-bold">1</span>
+                                className="flex-shrink-0 w-6 h-6 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center text-sm font-bold">1</span>
                             <span className="text-gray-600">选择你女朋友的性格类型（萌妹、御姐、傲娇...）</span>
                         </li>
                         <li className="flex items-start gap-3">
                             <span
-                                className="flex-shrink-0 w-6 h-6 bg-pink-100 text-pink-600 rounded-full flex items-center justify-center text-sm font-bold">2</span>
+                                className="flex-shrink-0 w-6 h-6 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center text-sm font-bold">2</span>
                             <span className="text-gray-600">扮演"男朋友"角色，通过聊天哄她开心</span>
                         </li>
                         <li className="flex items-start gap-3">
                             <span
-                                className="flex-shrink-0 w-6 h-6 bg-pink-100 text-pink-600 rounded-full flex items-center justify-center text-sm font-bold">3</span>
+                                className="flex-shrink-0 w-6 h-6 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center text-sm font-bold">3</span>
                             <span className="text-gray-600">她的愤怒值从100降到0，你就毕业啦！</span>
                         </li>
                     </ul>
@@ -145,11 +145,11 @@ export default function Home() {
                     </div>
                 </div>
                 <div
-                    className="bg-gradient-to-r from-pink-500 to-rose-500 rounded-2xl shadow-lg p-6 mb-6 text-white">
+                    className="bg-gradient-to-r from-blue-500 to-indigo-500 rounded-2xl shadow-lg p-6 mb-6 text-white">
                     <h2 className="text-xl font-bold mb-3 flex items-center gap-2">
                         <span className="text-2xl">💡</span>小贴士
                                   </h2>
-                    <p className="text-pink-100 text-sm leading-relaxed">每位女生都有不同的性格，选对"哄法"很重要！多用点心，
+                    <p className="text-blue-100 text-sm leading-relaxed">每位女生都有不同的性格，选对"哄法"很重要！多用点心，
                                     真诚最重要。记住：她要的不是你认输，而是你懂她。
                                   </p>
                 </div>
@@ -184,7 +184,7 @@ export default function Home() {
                         </div>
                         <Link
                             href="/login"
-                            className="px-4 py-1.5 bg-pink-500 text-white text-sm font-medium rounded-full hover:bg-pink-600 transition-colors">登录
+                            className="px-4 py-1.5 bg-blue-500 text-white text-sm font-medium rounded-full hover:bg-blue-600 transition-colors">登录
                                           </Link>
                     </div>
                 </div>}
@@ -194,14 +194,14 @@ export default function Home() {
                 {}
                 <Link href="/blog">
                     <button
-                        className="w-full py-3 bg-white border-2 border-pink-300 text-pink-600 font-bold rounded-full shadow-md hover:shadow-lg hover:border-pink-400 transition-all duration-200 mb-4 flex items-center justify-center gap-2">
+                        className="w-full py-3 bg-white border-2 border-blue-300 text-blue-600 font-bold rounded-full shadow-md hover:shadow-lg hover:border-blue-400 transition-all duration-200 mb-4 flex items-center justify-center gap-2">
                         <span className="text-xl">📚</span>
                         <span>哄人攻略</span>
                     </button>
                 </Link>
                 <Link href="/select">
                     <button
-                        className="w-full py-4 bg-gradient-to-r from-pink-500 to-rose-500 text-white font-bold text-lg rounded-full shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-200">开始游戏 🎮
+                        className="w-full py-4 bg-gradient-to-r from-blue-500 to-indigo-500 text-white font-bold text-lg rounded-full shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-200">开始游戏 🎮
                                   </button>
                 </Link>
                 <p className="text-center text-gray-400 text-xs mt-4">每天可以玩 50 次哦 ~

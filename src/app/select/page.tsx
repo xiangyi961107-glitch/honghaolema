@@ -31,7 +31,7 @@ export default function SelectPage() {
 
   if (isLimited) {
     return (
-      <div className="min-h-screen bg-gradient-to-b from-pink-50 to-white flex flex-col items-center justify-center px-6">
+      <div className="min-h-screen bg-gradient-to-b from-blue-50 to-white flex flex-col items-center justify-center px-6">
         <div className="text-6xl mb-6">😢</div>
         <h1 className="text-2xl font-bold text-gray-800 mb-4">今日次数已用完</h1>
         <p className="text-gray-500 text-center mb-8 max-w-xs">
@@ -47,9 +47,9 @@ export default function SelectPage() {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-pink-50 to-white pb-8">
+    <div className="min-h-screen bg-gradient-to-b from-blue-50 to-white pb-8">
       {/* 顶部 */}
-      <div className="sticky top-0 bg-white/80 backdrop-blur-md z-10 border-b border-pink-100">
+      <div className="sticky top-0 bg-white/80 backdrop-blur-md z-10 border-b border-blue-100">
         <div className="max-w-md mx-auto px-6 py-4 flex items-center justify-between">
           <Link href="/" className="text-gray-500 hover:text-gray-700 transition-colors">
             <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -57,7 +57,7 @@ export default function SelectPage() {
             </svg>
           </Link>
           <h1 className="text-lg font-bold text-gray-800">选择女朋友类型</h1>
-          <div className="text-sm text-pink-500 font-medium">
+          <div className="text-sm text-blue-500 font-medium">
             剩余 {remainingCount} 次
           </div>
         </div>
@@ -76,7 +76,7 @@ export default function SelectPage() {
               onClick={() => setSelectedCharacter(character.id)}
               className={`p-4 rounded-2xl transition-all duration-200 ${
                 selectedCharacter === character.id
-                  ? 'bg-gradient-to-br from-pink-500 to-rose-500 text-white shadow-lg transform scale-105'
+                  ? 'bg-gradient-to-br from-blue-500 to-indigo-500 text-white shadow-lg transform scale-105'
                   : 'bg-white shadow hover:shadow-md'
               }`}
             >
@@ -86,7 +86,7 @@ export default function SelectPage() {
               <div className={`font-bold mb-1 ${selectedCharacter === character.id ? 'text-white' : 'text-gray-800'}`}>
                 {character.name}
               </div>
-              <div className={`text-xs ${selectedCharacter === character.id ? 'text-pink-100' : 'text-gray-400'}`}>
+              <div className={`text-xs ${selectedCharacter === character.id ? 'text-blue-100' : 'text-gray-400'}`}>
                 {character.description}
               </div>
             </button>
@@ -101,7 +101,7 @@ export default function SelectPage() {
           disabled={!selectedCharacter}
           className={`w-full py-4 font-bold text-lg rounded-full shadow-lg transition-all duration-200 ${
             selectedCharacter
-              ? 'bg-gradient-to-r from-pink-500 to-rose-500 text-white hover:shadow-xl transform hover:scale-105'
+              ? 'bg-gradient-to-r from-blue-500 to-indigo-500 text-white hover:shadow-xl transform hover:scale-105'
               : 'bg-gray-200 text-gray-400 cursor-not-allowed'
           }`}
         >

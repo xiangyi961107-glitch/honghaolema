@@ -500,7 +500,7 @@ function GameContent() {
           {isTyping && (
             <div className="flex justify-start animate-fade-in">
               <div className="flex items-end gap-2">
-                <div className="w-10 h-10 rounded-full overflow-hidden bg-pink-100 flex items-center justify-center text-2xl mr-2 shadow-sm">
+                <div className="w-10 h-10 rounded-full overflow-hidden bg-blue-100 flex items-center justify-center text-2xl mr-2 shadow-sm">
                   {characterConfig.avatar ? (
                     <img
                       src={characterConfig.avatar}
@@ -555,12 +555,12 @@ function GameContent() {
                 onKeyPress={(e) => e.key === 'Enter' && handleSend()}
                 placeholder="输入哄她的话..."
                 disabled={isTyping}
-                className="flex-1 px-4 py-3 bg-gray-100 rounded-full focus:outline-none focus:ring-2 focus:ring-pink-500 disabled:opacity-50"
+                className="flex-1 px-4 py-3 bg-gray-100 rounded-full focus:outline-none focus:ring-2 focus:ring-blue-500 disabled:opacity-50"
               />
               <button
                 onClick={handleSend}
                 disabled={!inputValue.trim() || isTyping}
-                className="p-3 bg-pink-500 text-white rounded-full disabled:opacity-50 disabled:cursor-not-allowed hover:bg-pink-600 transition-colors"
+                className="p-3 bg-blue-500 text-white rounded-full disabled:opacity-50 disabled:cursor-not-allowed hover:bg-blue-600 transition-colors"
               >
                 <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
@@ -619,7 +619,7 @@ function LoadingFallback() {
   return (
     <div className="min-h-screen bg-gray-100 flex items-center justify-center">
       <div className="text-center">
-        <div className="w-12 h-12 border-4 border-pink-500 border-t-transparent rounded-full animate-spin mx-auto mb-4"></div>
+        <div className="w-12 h-12 border-4 border-blue-500 border-t-transparent rounded-full animate-spin mx-auto mb-4"></div>
         <p className="text-gray-500">加载中...</p>
       </div>
     </div>

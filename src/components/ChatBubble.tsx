@@ -42,7 +42,7 @@ export default function ChatBubble({
     <div className={`flex ${isUser ? 'justify-end' : 'justify-start'} animate-fade-in`}>
       {/* AI 头像 */}
       {!isUser && (
-        <div className="flex-shrink-0 w-10 h-10 rounded-full overflow-hidden bg-pink-100 flex items-center justify-center mr-2 shadow-sm">
+        <div className="flex-shrink-0 w-10 h-10 rounded-full overflow-hidden bg-blue-100 flex items-center justify-center mr-2 shadow-sm">
           {characterConfig?.avatar ? (
             <Image
               src={characterConfig.avatar}
@@ -79,7 +79,7 @@ export default function ChatBubble({
                 audioLoading
                   ? 'bg-gray-100 cursor-wait'
                   : isPlaying
-                  ? 'bg-pink-100 text-pink-600'
+                  ? 'bg-blue-100 text-blue-600'
                   : audioData
                   ? 'bg-blue-100 text-blue-600 hover:bg-blue-200'
                   : 'bg-gray-100 text-gray-300'

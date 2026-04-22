@@ -63,7 +63,7 @@ export default function VoicePlayButton({
           audioLoading
             ? 'bg-gray-100 text-gray-400 cursor-wait'
             : isPlaying
-            ? 'bg-pink-100 text-pink-600'
+            ? 'bg-blue-100 text-blue-600'
             : 'bg-blue-100 text-blue-600 hover:bg-blue-200'
         } ${disabled ? 'opacity-50 cursor-not-allowed' : ''}`}
       >

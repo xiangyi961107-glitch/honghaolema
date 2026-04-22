@@ -205,7 +205,7 @@ export default function ResultModal({
             {options.showReplay && (
               <button
                 onClick={onReplay}
-                className="flex-1 py-3 bg-pink-500 text-white font-bold rounded-full hover:bg-pink-600 transition-colors"
+                className="flex-1 py-3 bg-blue-500 text-white font-bold rounded-full hover:bg-blue-600 transition-colors"
               >
                 再来一局 🔄
               </button>

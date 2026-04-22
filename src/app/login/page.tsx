@@ -41,11 +41,11 @@ export default function LoginPage() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-pink-50 via-white to-purple-50 flex items-center justify-center p-4">
+    <div className="min-h-screen bg-gradient-to-b from-blue-50 via-white to-purple-50 flex items-center justify-center p-4">
       <div className="bg-white rounded-3xl p-8 shadow-lg w-full max-w-sm">
         {/* Logo */}
         <div className="text-center mb-8">
-          <h1 className="text-2xl font-bold text-gray-800">💝 哄好了没</h1>
+          <h1 className="text-2xl font-bold text-gray-800">💙 哄好了没</h1>
           <p className="text-gray-500 text-sm mt-1">登录账号</p>
         </div>
 
@@ -61,7 +61,7 @@ export default function LoginPage() {
               value={username}
               onChange={(e) => setUsername(e.target.value)}
               placeholder="请输入用户名"
-              className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-pink-300 focus:border-transparent"
+              className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-300 focus:border-transparent"
               required
             />
           </div>
@@ -76,7 +76,7 @@ export default function LoginPage() {
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               placeholder="请输入密码"
-              className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-pink-300 focus:border-transparent"
+              className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-300 focus:border-transparent"
               required
             />
           </div>
@@ -90,7 +90,7 @@ export default function LoginPage() {
           <button
             type="submit"
             disabled={loading}
-            className="w-full py-3 bg-gradient-to-r from-pink-500 to-rose-500 text-white font-bold rounded-full hover:shadow-lg transition-all disabled:opacity-50"
+            className="w-full py-3 bg-gradient-to-r from-blue-500 to-indigo-500 text-white font-bold rounded-full hover:shadow-lg transition-all disabled:opacity-50"
           >
             {loading ? '登录中...' : '登录'}
           </button>
@@ -99,14 +99,14 @@ export default function LoginPage() {
         {/* 注册链接 */}
         <p className="text-center text-gray-500 text-sm mt-6">
           还没有账号？
-          <Link href="/register" className="text-pink-500 hover:underline font-medium">
+          <Link href="/register" className="text-blue-500 hover:underline font-medium">
             立即注册
           </Link>
         </p>
 
         {/* 返回首页 */}
         <p className="text-center mt-4">
-          <Link href="/" className="text-gray-400 text-sm hover:text-pink-500">
+          <Link href="/" className="text-gray-400 text-sm hover:text-blue-500">
             返回首页
           </Link>
         </p>

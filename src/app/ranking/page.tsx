@@ -80,12 +80,12 @@ export default function RankingPage() {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-yellow-50 via-white to-pink-50">
+    <div className="min-h-screen bg-gradient-to-b from-yellow-50 via-white to-blue-50">
       {/* 顶部导航 */}
       <header className="bg-white/80 backdrop-blur-sm sticky top-0 z-50 border-b border-yellow-100">
         <div className="max-w-md mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
-            <Link href="/" className="flex items-center gap-2 text-gray-600 hover:text-pink-500 transition-colors">
+            <Link href="/" className="flex items-center gap-2 text-gray-600 hover:text-blue-500 transition-colors">
               <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
               </svg>
@@ -101,7 +101,7 @@ export default function RankingPage() {
       {user && (
         <div className="max-w-md mx-auto px-4 pt-4">
           <div className="bg-white rounded-2xl p-4 shadow-sm border border-yellow-100 flex items-center gap-3">
-            <div className="w-10 h-10 bg-pink-100 rounded-full flex items-center justify-center">
+            <div className="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center">
               <span className="text-lg">👤</span>
             </div>
             <div className="flex-1">
@@ -159,7 +159,7 @@ export default function RankingPage() {
                     <p className="text-gray-800 font-medium">{item.username}</p>
                   </div>
                   <div className="text-right">
-                    <p className="text-pink-500 font-bold">{item.winCount}次</p>
+                    <p className="text-blue-500 font-bold">{item.winCount}次</p>
                     <p className="text-gray-400 text-xs">毕业</p>
                   </div>
                 </div>

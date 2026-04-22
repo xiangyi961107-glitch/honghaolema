@@ -90,7 +90,7 @@ export default function ProfilePage() {
     : '0';
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-pink-50 via-purple-50 to-indigo-50">
+    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-purple-50 to-indigo-50">
       {/* 头部 */}
       <header className="bg-white shadow-sm">
         <div className="max-w-4xl mx-auto px-4 py-4 flex items-center justify-between">
@@ -116,7 +116,7 @@ export default function ProfilePage() {
         {/* 用户信息卡片 */}
         <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
           <div className="flex items-center gap-4">
-            <div className="w-16 h-16 bg-gradient-to-br from-pink-400 to-purple-500 rounded-full flex items-center justify-center text-white text-2xl font-bold">
+            <div className="w-16 h-16 bg-gradient-to-br from-blue-400 to-purple-500 rounded-full flex items-center justify-center text-white text-2xl font-bold">
               {user?.username?.charAt(0).toUpperCase()}
             </div>
             <div>
@@ -156,7 +156,7 @@ export default function ProfilePage() {
               <p className="text-gray-500 mb-4">还没有游戏记录</p>
               <button
                 onClick={() => router.push('/select')}
-                className="px-6 py-2 bg-pink-500 text-white rounded-full hover:bg-pink-600 transition-colors"
+                className="px-6 py-2 bg-blue-500 text-white rounded-full hover:bg-blue-600 transition-colors"
               >
                 开始游戏
               </button>

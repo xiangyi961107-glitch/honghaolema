@@ -95,12 +95,12 @@ export default function BlogPage() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-pink-50 via-white to-purple-50">
+    <div className="min-h-screen bg-gradient-to-b from-blue-50 via-white to-purple-50">
       {/* 顶部导航 */}
-      <header className="bg-white/80 backdrop-blur-sm sticky top-0 z-50 border-b border-pink-100">
+      <header className="bg-white/80 backdrop-blur-sm sticky top-0 z-50 border-b border-blue-100">
         <div className="max-w-4xl mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
-            <Link href="/" className="flex items-center gap-2 text-gray-600 hover:text-pink-500 transition-colors">
+            <Link href="/" className="flex items-center gap-2 text-gray-600 hover:text-blue-500 transition-colors">
               <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
               </svg>
@@ -123,7 +123,7 @@ export default function BlogPage() {
         {/* 加载状态 */}
         {loading ? (
           <div className="flex justify-center items-center py-20">
-            <div className="animate-spin rounded-full h-10 w-10 border-4 border-pink-200 border-t-pink-500" />
+            <div className="animate-spin rounded-full h-10 w-10 border-4 border-blue-200 border-t-blue-500" />
           </div>
         ) : (
           <>
@@ -133,14 +133,14 @@ export default function BlogPage() {
                 <Link
                   key={post.id}
                   href={`/blog/${post.id}`}
-                  className="group bg-white rounded-2xl p-6 shadow-sm hover:shadow-lg transition-all duration-300 border border-pink-100 hover:border-pink-300"
+                  className="group bg-white rounded-2xl p-6 shadow-sm hover:shadow-lg transition-all duration-300 border border-blue-100 hover:border-blue-300"
                 >
                   {/* 标签 */}
                   <div className="flex flex-wrap gap-2 mb-3">
                     {(post.tags || []).slice(0, 2).map((tag) => (
                       <span
                         key={tag}
-                        className="px-2 py-1 text-xs bg-pink-100 text-pink-600 rounded-full"
+                        className="px-2 py-1 text-xs bg-blue-100 text-blue-600 rounded-full"
                       >
                         {tag}
                       </span>
@@ -148,7 +148,7 @@ export default function BlogPage() {
                   </div>
 
                   {/* 标题 */}
-                  <h3 className="text-lg font-bold text-gray-800 mb-2 group-hover:text-pink-500 transition-colors">
+                  <h3 className="text-lg font-bold text-gray-800 mb-2 group-hover:text-blue-500 transition-colors">
                     {post.title}
                   </h3>
 
@@ -164,7 +164,7 @@ export default function BlogPage() {
                   </div>
 
                   {/* 阅读更多指示 */}
-                  <div className="mt-4 flex items-center gap-1 text-pink-500 text-sm font-medium opacity-0 group-hover:opacity-100 transition-opacity">
+                  <div className="mt-4 flex items-center gap-1 text-blue-500 text-sm font-medium opacity-0 group-hover:opacity-100 transition-opacity">
                     <span>阅读全文</span>
                     <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
@@ -189,13 +189,13 @@ export default function BlogPage() {
 
         {/* 分隔线 */}
         <div className="my-12 flex items-center gap-4">
-          <div className="flex-1 h-px bg-gradient-to-r from-transparent via-pink-200 to-transparent" />
+          <div className="flex-1 h-px bg-gradient-to-r from-transparent via-blue-200 to-transparent" />
           <span className="text-gray-400 text-sm">学以致用</span>
-          <div className="flex-1 h-px bg-gradient-to-r from-transparent via-pink-200 to-transparent" />
+          <div className="flex-1 h-px bg-gradient-to-r from-transparent via-blue-200 to-transparent" />
         </div>
 
         {/* 开始游戏入口 */}
-        <div className="bg-gradient-to-r from-pink-500 to-purple-500 rounded-3xl p-8 text-white text-center">
+        <div className="bg-gradient-to-r from-blue-500 to-purple-500 rounded-3xl p-8 text-white text-center">
           <h3 className="text-2xl font-bold mb-2">📚 学完了？来实战演练！</h3>
           <p className="text-white/80 mb-6">光看理论不够，还得实际练习一下</p>
 
@@ -211,7 +211,7 @@ export default function BlogPage() {
                     onClick={() => setSelectedCharacter(key)}
                     className={`px-4 py-2 rounded-full text-sm font-medium transition-all ${
                       selectedCharacter === key
-                        ? 'bg-white text-pink-500 shadow-lg'
+                        ? 'bg-white text-blue-500 shadow-lg'
                         : 'bg-white/20 text-white hover:bg-white/30'
                     }`}
                   >
@@ -233,7 +233,7 @@ export default function BlogPage() {
           <button
             onClick={handleStartGame}
             disabled={!canPlay || !selectedCharacter}
-            className="px-8 py-3 bg-white text-pink-500 font-bold rounded-full hover:shadow-xl transition-all disabled:opacity-50 disabled:cursor-not-allowed"
+            className="px-8 py-3 bg-white text-blue-500 font-bold rounded-full hover:shadow-xl transition-all disabled:opacity-50 disabled:cursor-not-allowed"
           >
             {!canPlay ? '今日次数已用完' : '开始练习'}
           </button>

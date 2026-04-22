@@ -68,18 +68,18 @@ export default function BlogPostPage({ params }: PageProps) {
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-gradient-to-b from-pink-50 to-white flex items-center justify-center">
-        <div className="animate-spin rounded-full h-10 w-10 border-4 border-pink-200 border-t-pink-500" />
+      <div className="min-h-screen bg-gradient-to-b from-blue-50 to-white flex items-center justify-center">
+        <div className="animate-spin rounded-full h-10 w-10 border-4 border-blue-200 border-t-blue-500" />
       </div>
     );
   }
 
   if (!post) {
     return (
-      <div className="min-h-screen bg-gradient-to-b from-pink-50 to-white flex items-center justify-center">
+      <div className="min-h-screen bg-gradient-to-b from-blue-50 to-white flex items-center justify-center">
         <div className="text-center">
           <p className="text-gray-500 mb-4">文章不存在</p>
-          <Link href="/blog" className="text-pink-500 hover:underline">
+          <Link href="/blog" className="text-blue-500 hover:underline">
             返回攻略列表
           </Link>
         </div>
@@ -88,12 +88,12 @@ export default function BlogPostPage({ params }: PageProps) {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-pink-50 via-white to-purple-50">
+    <div className="min-h-screen bg-gradient-to-b from-blue-50 via-white to-purple-50">
       {/* 顶部导航 */}
-      <header className="bg-white/80 backdrop-blur-sm sticky top-0 z-50 border-b border-pink-100">
+      <header className="bg-white/80 backdrop-blur-sm sticky top-0 z-50 border-b border-blue-100">
         <div className="max-w-3xl mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
-            <Link href="/blog" className="flex items-center gap-2 text-gray-600 hover:text-pink-500 transition-colors">
+            <Link href="/blog" className="flex items-center gap-2 text-gray-600 hover:text-blue-500 transition-colors">
               <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
               </svg>
@@ -108,13 +108,13 @@ export default function BlogPostPage({ params }: PageProps) {
       {/* 文章内容 */}
       <main className="max-w-3xl mx-auto px-4 py-8">
         {/* 文章头部 */}
-        <article className="bg-white rounded-3xl p-8 shadow-sm border border-pink-100 mb-8">
+        <article className="bg-white rounded-3xl p-8 shadow-sm border border-blue-100 mb-8">
           {/* 标签 */}
           <div className="flex flex-wrap gap-2 mb-4">
             {(post.tags || []).map((tag) => (
               <span
                 key={tag}
-                className="px-3 py-1 text-xs bg-pink-100 text-pink-600 rounded-full"
+                className="px-3 py-1 text-xs bg-blue-100 text-blue-600 rounded-full"
               >
                 {tag}
               </span>
@@ -134,7 +134,7 @@ export default function BlogPostPage({ params }: PageProps) {
           </div>
 
           {/* 摘要 */}
-          <p className="text-gray-600 mb-6 p-4 bg-pink-50 rounded-xl">
+          <p className="text-gray-600 mb-6 p-4 bg-blue-50 rounded-xl">
             {post.summary}
           </p>
 
@@ -167,10 +167,10 @@ export default function BlogPostPage({ params }: PageProps) {
               <Link
                 key={relatedPost.id}
                 href={`/blog/${relatedPost.id}`}
-                className="bg-white rounded-xl p-4 border border-pink-100 hover:border-pink-300 transition-colors flex items-center gap-4"
+                className="bg-white rounded-xl p-4 border border-blue-100 hover:border-blue-300 transition-colors flex items-center gap-4"
               >
                 <div className="flex-1">
-                  <h4 className="font-medium text-gray-800 hover:text-pink-500 transition-colors">
+                  <h4 className="font-medium text-gray-800 hover:text-blue-500 transition-colors">
                     {relatedPost.title}
                   </h4>
                   <p className="text-sm text-gray-400 mt-1 line-clamp-1">
@@ -186,7 +186,7 @@ export default function BlogPostPage({ params }: PageProps) {
         </div>
 
         {/* 开始游戏 */}
-        <div className="bg-gradient-to-r from-pink-500 to-purple-500 rounded-2xl p-6 text-white text-center">
+        <div className="bg-gradient-to-r from-blue-500 to-purple-500 rounded-2xl p-6 text-white text-center">
           <h3 className="text-lg font-bold mb-2">📚 学以致用，去游戏里练习吧！</h3>
           {!countLoading && (
             <p className="text-white/60 text-sm mb-4">
@@ -196,7 +196,7 @@ export default function BlogPostPage({ params }: PageProps) {
           <button
             onClick={() => router.push('/blog')}
             disabled={!canPlay}
-            className="px-6 py-2 bg-white text-pink-500 font-bold rounded-full hover:shadow-lg transition-all disabled:opacity-50"
+            className="px-6 py-2 bg-white text-blue-500 font-bold rounded-full hover:shadow-lg transition-all disabled:opacity-50"
           >
             {!canPlay ? '今日次数已用完' : '开始练习'}
           </button>
