@@ -76,7 +76,7 @@ export default function SelectPage() {
               onClick={() => setSelectedCharacter(character.id)}
               className={`p-4 rounded-2xl transition-all duration-200 ${
                 selectedCharacter === character.id
-                  ? 'bg-gradient-to-br from-blue-500 to-rose-500 text-white shadow-lg transform scale-105'
+                  ? 'bg-gradient-to-br from-blue-500 to-indigo-500 text-white shadow-lg transform scale-105'
                   : 'bg-white shadow hover:shadow-md'
               }`}
             >
@@ -101,7 +101,7 @@ export default function SelectPage() {
           disabled={!selectedCharacter}
           className={`w-full py-4 font-bold text-lg rounded-full shadow-lg transition-all duration-200 ${
             selectedCharacter
-              ? 'bg-gradient-to-r from-blue-500 to-rose-500 text-white hover:shadow-xl transform hover:scale-105'
+              ? 'bg-gradient-to-r from-blue-500 to-indigo-500 text-white hover:shadow-xl transform hover:scale-105'
               : 'bg-gray-200 text-gray-400 cursor-not-allowed'
           }`}
         >

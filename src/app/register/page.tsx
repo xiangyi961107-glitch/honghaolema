@@ -53,7 +53,7 @@ export default function RegisterPage() {
       <div className="bg-white rounded-3xl p-8 shadow-lg w-full max-w-sm">
         {/* Logo */}
         <div className="text-center mb-8">
-          <h1 className="text-2xl font-bold text-gray-800">💝 哄好了没</h1>
+          <h1 className="text-2xl font-bold text-gray-800">💙 哄好了没</h1>
           <p className="text-gray-500 text-sm mt-1">注册新账号</p>
         </div>
 
@@ -113,7 +113,7 @@ export default function RegisterPage() {
           <button
             type="submit"
             disabled={loading}
-            className="w-full py-3 bg-gradient-to-r from-blue-500 to-rose-500 text-white font-bold rounded-full hover:shadow-lg transition-all disabled:opacity-50"
+            className="w-full py-3 bg-gradient-to-r from-blue-500 to-indigo-500 text-white font-bold rounded-full hover:shadow-lg transition-all disabled:opacity-50"
           >
             {loading ? '注册中...' : '注册'}
           </button>
